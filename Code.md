@@ -1,4 +1,4 @@
-'''
+'''C
 #include "meArm.h"
 #include <SparkFun_MAG3110.h>
 
