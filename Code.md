@@ -1,4 +1,4 @@
-#include "meArm.h"
+`#include "meArm.h"
 #include <SparkFun_MAG3110.h>
 
 // Set pins for servos on robotic arm
@@ -10,7 +10,7 @@ int gripperPin = 5; // Not used
 // Create x,y,z variables
 int x, y, z;
 
-// Create variables for magnetometer ouput
+// Create variables for magnetometer output
 int xf, yf, zf;
 
 // Create magnitude
@@ -212,4 +212,4 @@ void loop() {
       magnetFound = true;
     }    
     } 
-  }
+  }'
