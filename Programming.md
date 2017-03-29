@@ -1,6 +1,7 @@
 Libraries
  
 SparkFun_MAG3110_Breakout_Board_Arduino_Library:  This library assists in the operation of the magnetometer. From this, methods to initialize and take samples of data were used.
+ 
 meArm Library: This library assists in the operation of the meArm robotic arm. This will enable the user to use Cartesian or polar coordinates. Inputs for this will correspond to millimeters.
  
 ![](http://bitofahack.com/timthumb/timthumb.php?zc=3&src=/images/meArm/arm_axis_cartesian.jpg)
